@@ -1,0 +1,5 @@
+__pycache__/
+*.py[co]
+.venv/
+figures/*.tmp
+.pytest_cache/
